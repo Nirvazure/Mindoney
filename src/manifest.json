@@ -1,0 +1,74 @@
+{
+    "name" : "Mindoney",
+    "appid" : "__UNI__CA9F502",
+    "description" : "Mind + Money = Mindoney",
+    "versionName" : "1.0.0",
+    "versionCode" : "100",
+    "transformPx" : false,
+    "app-plus" : {
+        "usingComponents" : true,
+        "nvueStyleCompiler" : "uni-app",
+        "compilerVersion" : 3,
+        "splashscreen" : {
+            "alwaysShowBeforeRender" : true,
+            "waiting" : true,
+            "autoclose" : true,
+            "delay" : 0
+        },
+        "modules" : {},
+        "distribute" : {
+            "android" : {
+                "permissions" : [
+                    "<uses-permission android:name=\"android.permission.CHANGE_NETWORK_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.MOUNT_UNMOUNT_FILESYSTEMS\"/>",
+                    "<uses-permission android:name=\"android.permission.VIBRATE\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_LOGS\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_WIFI_STATE\"/>",
+                    "<uses-feature android:name=\"android.hardware.camera.autofocus\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.CAMERA\"/>",
+                    "<uses-permission android:name=\"android.permission.GET_ACCOUNTS\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_PHONE_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.CHANGE_WIFI_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.WAKE_LOCK\"/>",
+                    "<uses-permission android:name=\"android.permission.FLASHLIGHT\"/>",
+                    "<uses-feature android:name=\"android.hardware.camera\"/>",
+                    "<uses-permission android:name=\"android.permission.WRITE_SETTINGS\"/>"
+                ]
+            },
+            "ios" : {
+                "dSYMs" : false
+            },
+            "sdkConfigs" : {},
+            "splashscreen" : {
+                "useOriginalMsgbox" : true
+            },
+            "icons" : {
+                "ios" : {
+                    "appstore" : "C:/Users/Nirva/Downloads/调整图片尺寸_5_1.3MB_imagesTool.com_24569/mindoney_WH_1024x1024px.png"
+                },
+                "android" : {
+                    "hdpi" : "C:/Users/Nirva/Downloads/调整图片尺寸_6_1.2MB_imagesTool.com_35390/Gemini_Generated_Image_ms1llfms1llfms1l_WH_72x72px.png",
+                    "xhdpi" : "C:/Users/Nirva/Downloads/调整图片尺寸_5_1.3MB_imagesTool.com_24569/mindoney_WH_96x96px.png",
+                    "xxhdpi" : "C:/Users/Nirva/Downloads/调整图片尺寸_5_1.3MB_imagesTool.com_24569/mindoney_WH_144x144px.png",
+                    "xxxhdpi" : "C:/Users/Nirva/Downloads/调整图片尺寸_5_1.3MB_imagesTool.com_24569/mindoney_WH_192x192px.png"
+                }
+            }
+        }
+    },
+    "quickapp" : {},
+    "mp-weixin" : {
+        "appid" : "",
+        "setting" : {
+            "urlCheck" : false
+        },
+        "usingComponents" : true
+    },
+    "vueVersion" : "3",
+    "privacy" : {
+        "prompt" : "template", //可取值template、none
+        "template" : {}
+    }
+}
+//prompt取值为template时有效，用于配置模板提示框上显示的内容
+

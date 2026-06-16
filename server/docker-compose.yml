@@ -1,0 +1,16 @@
+# 本地 PostgreSQL：docker compose up -d
+# DATABASE_URL=postgresql://mindoney:mindoney@localhost:5432/mindoney
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: mindoney
+      POSTGRES_PASSWORD: mindoney
+      POSTGRES_DB: mindoney
+    ports:
+      - '5432:5432'
+    volumes:
+      - mindoney_pg_data:/var/lib/postgresql/data
+
+volumes:
+  mindoney_pg_data:

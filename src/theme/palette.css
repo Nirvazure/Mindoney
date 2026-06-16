@@ -1,0 +1,11 @@
+/**
+ * Mindoney — 现实轨配色（推荐只改这里）
+ *
+ * 当前默认为炭黑（与 --color-ink 一致），与观念绿形成对比。
+ * 修改 --color-accent-real 时，请同步 src/utils/iconifyLucide.ts 的 PALETTE_REAL_ICON_HEX。
+ */
+page {
+  --color-accent-real: #1a1c1e;
+  --color-tile-real: rgba(26, 28, 30, 0.1);
+  --color-pc-stat-tint-real: rgba(26, 28, 30, 0.08);
+}

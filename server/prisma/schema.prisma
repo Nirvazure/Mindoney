@@ -1,0 +1,53 @@
+generator client {
+  provider = "prisma-client-js"
+  // 生成在 node_modules 外，减轻 Windows 下对 .prisma\client 内 DLL 的锁定/杀毒干扰
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id         String   @id @default(cuid())
+  authingSub String   @unique
+  createdAt  DateTime @default(now())
+  dreams     Dream[]
+  wallet     Wallet?
+}
+
+model Wallet {
+  id        String @id @default(cuid())
+  userId    String @unique
+  user      User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  balance   Float  @default(0)
+}
+
+model Dream {
+  id          String        @id @default(cuid())
+  userId      String
+  user        User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title       String
+  totalPrice  Float
+  mode        String
+  realTah     Float         @default(0)
+  mindTah     Float         @default(0)
+  isFinished  Boolean       @default(false)
+  finishedAt  DateTime?
+  createdAt   DateTime      @default(now())
+  isSample    Boolean       @default(false)
+  coverImage  String?
+  walletScope String        @default("pocket")
+  transactions Transaction[]
+}
+
+model Transaction {
+  id        String   @id @default(cuid())
+  dreamId   String
+  dream     Dream    @relation(fields: [dreamId], references: [id], onDelete: Cascade)
+  type      String
+  amount    Float
+  note      String
+  createdAt DateTime @default(now())
+}

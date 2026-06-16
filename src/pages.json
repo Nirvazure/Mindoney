@@ -1,0 +1,71 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "记账",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/create/create",
+      "style": {
+        "navigationBarTitleText": "许愿",
+        "navigationStyle": "default",
+        "navigationBarBackgroundColor": "#f8faf8",
+        "backgroundColor": "#f8faf8",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/crop-cover/crop-cover",
+      "style": {
+        "navigationBarTitleText": "裁剪封面",
+        "navigationStyle": "default",
+        "navigationBarBackgroundColor": "#f8faf8",
+        "backgroundColor": "#f8faf8",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/detail/detail",
+      "style": {
+        "navigationBarTitleText": "梦想详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/profile/profile",
+      "style": {
+        "navigationBarTitleText": "我的",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/login/callback",
+      "style": {
+        "navigationBarTitleText": "登录",
+        "navigationStyle": "default",
+        "navigationBarBackgroundColor": "#f8faf8",
+        "backgroundColor": "#f8faf8",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/login/login",
+      "style": {
+        "navigationBarTitleText": "登录与同步",
+        "navigationStyle": "default",
+        "navigationBarBackgroundColor": "#f8faf8",
+        "backgroundColor": "#f8faf8",
+        "navigationBarTextStyle": "black"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "Mindoney",
+    "navigationBarBackgroundColor": "#f8faf8",
+    "backgroundColor": "#f8faf8"
+  }
+}

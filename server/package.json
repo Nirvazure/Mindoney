@@ -1,0 +1,26 @@
+{
+  "name": "mindoney-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "build": "tsc",
+    "db:migrate": "prisma migrate dev",
+    "db:push": "prisma db push",
+    "postinstall": "node scripts/prisma-generate-safe.mjs"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.13.8",
+    "@prisma/client": "^6.5.0",
+    "dotenv": "^17.4.0",
+    "hono": "^4.7.4",
+    "jose": "^5.10.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "prisma": "^6.5.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
